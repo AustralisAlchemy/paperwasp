@@ -1,0 +1,12 @@
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\bin\Debug\net10.0\Paperwasp.Core.deps.json
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\bin\Debug\net10.0\Paperwasp.Core.dll
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\bin\Debug\net10.0\Paperwasp.Core.pdb
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.csproj.AssemblyReference.cache
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.AssemblyInfoInputs.cache
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.AssemblyInfo.cs
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.csproj.CoreCompileInputs.cache
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.dll
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\refint\Paperwasp.Core.dll
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\Paperwasp.Core.pdb
+c:\Users\shaun\Desktop\paperwasp\publish\src\Paperwasp.Core\obj\Debug\net10.0\ref\Paperwasp.Core.dll
