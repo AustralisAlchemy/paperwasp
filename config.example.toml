@@ -1,0 +1,93 @@
+# Paperwasp example configuration.
+# Copy this file to `config.toml` (or launch `paperwasp` interactively to run the first-run setup wizard).
+# Never put passwords here: run `paperwasp credentials set` to store them in your OS credential store.
+# Compiled hard limits (such as min_delay >= 2.0 s) cannot be loosened here.
+
+[forum]
+base_url = "https://forum.example.org/index.php"
+display_name = "YourMemberName"
+member_id = 1234
+posts_per_page = 50
+topics_per_page = 50
+members_per_page = 50
+time_zone = "UTC"
+time_format = "%d %B %Y, %H:%M:%S"
+redirect_boards = []             # board IDs that redirect off-site (never requested)
+
+[http]
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+connect_timeout = 20.0
+read_timeout = 60.0
+read_robots_txt = true
+
+[pacing]                         # compiled floor: min_delay >= 2.0 s
+min_delay = 3.0
+max_delay = 5.0
+slow_ratio = 2.0
+slow_step = 1.5
+slow_max = 4.0
+relax_after = 20
+
+[backoff]
+base_delay = 60.0
+max_delay = 3600.0
+max_consecutive_failures = 10
+attempts_per_page = 3
+page_retry_after = 3600.0
+wait_on_maintenance = false
+
+[limits]
+request_budget = 0               # 0 = unlimited
+max_parse_failures = 3
+
+[quiet_hours]                    # empty start/end = disabled
+start = ""
+end = ""
+timezone = "UTC"
+
+[paths]
+# Leave commented out to use the OS default (%LOCALAPPDATA%\paperwasp on Windows, ~/.local/share/paperwasp on Linux),
+# or set explicit absolute paths (e.g. 'D:\paperwasp-data' on Windows or '/var/lib/paperwasp/data' on Linux):
+# data_dir = 'D:\paperwasp-data'
+# backup_dir = 'D:\paperwasp-backups'
+foreign_locks = []
+cookie_file = ""                 # empty = OS default (%LOCALAPPDATA%\paperwasp\cookies.dpapi on Windows)
+
+[safety]
+standing_permission = false      # keep false to require typing `yes` before networked runs
+
+[credentials]
+store = "auto"                   # auto | windows | secret-service | file
+file = ""                        # used only when store = "file" (mode 0600)
+
+[collections]
+default = "main"
+categories = {}
+boards = {}
+
+[mirror]
+dir = ""                         # empty = <data_dir>/mirror
+live = true                      # incrementally build static offline mirror during crawl & sync
+connections = 2                  # compiled ceiling: 4
+min_gap = 1.0                    # compiled floor: 0.5 s
+max_gap = 2.0
+attachments = true
+external_images = "link"
+extra_paths = []
+extra_urls = []
+
+[sync]
+use_feed = true
+reverify_weeks = 26
+recent_days = 28
+max_reverify_pages = 1500
+profile_reverify_weeks = 26
+full_walk_weeks = 4
+max_missing_posts = 50
+max_missing_topics = 10
+mass_change_ratio = 0.05
+stale_days = 14
+backup_after = true
+keep_weekly = 8
+keep_monthly = 6
+time_limit_hours = 12

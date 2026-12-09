@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Paperwasp.App/Paperwasp.App.csproj" />
+    <Project Path="src/Paperwasp.Cli/Paperwasp.Cli.csproj" />
+    <Project Path="src/Paperwasp.Core/Paperwasp.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Paperwasp.Tests/Paperwasp.Tests.csproj" />
+  </Folder>
+</Solution>
